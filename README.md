@@ -55,7 +55,8 @@ You can find the official Amazon GameLift Servers documentation [here](https://d
 
 ## Building the SDK
 
-To build the server SDK, follow these instructions for your operating system:
+To build the server SDK, follow these instructions for your operating system. To build without network access, add
+`-DRUN_UNIT_TESTS=0` to the `cmake` command:
 
 ### Linux
 
