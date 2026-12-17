@@ -48,7 +48,7 @@ enum class AWS_GAMELIFT_API GAMELIFT_ERROR_TYPE {
     PROCESS_READY_FAILED,            // The server SDK could not contact the service to report the
                                      // process is ready.
     SDK_VERSION_DETECTION_FAILED,    // SDK version detection failed.
-    SERVICE_CALL_FAILED,             // A call to an AWS service has failed.
+    SERVICE_CALL_FAILED,             // A call to an Amazon Web Services service has failed.
     STX_CALL_FAILED,                 // A call to the XStx server backend component has failed.
     STX_INITIALIZATION_FAILED,       // The XStx server backend component has failed to initialize.
     UNEXPECTED_PLAYER_SESSION,       // An unregistered player session was encountered by the server.
@@ -314,7 +314,7 @@ private:
             case GAMELIFT_ERROR_TYPE::SDK_VERSION_DETECTION_FAILED:
                 return "Could not detect SDK version.";
             case GAMELIFT_ERROR_TYPE::SERVICE_CALL_FAILED:
-                return "An AWS service call has failed. See the root cause error for more information.";
+                return "An Amazon Web Services service call has failed. See the root cause error for more information.";
             case GAMELIFT_ERROR_TYPE::STX_CALL_FAILED:
                 return "An internal call to the STX server backend component has failed.";
             case GAMELIFT_ERROR_TYPE::STX_INITIALIZATION_FAILED:

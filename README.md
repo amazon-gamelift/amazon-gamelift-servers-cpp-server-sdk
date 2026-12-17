@@ -219,7 +219,7 @@ Option to run unit tests as part of the build process.
 ## Metrics
 
 This SDK enables the feature to collect and ship telemetry metrics from your game servers hosted on Amazon GameLift Servers to
-AWS services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](./telemetry-metrics/METRICS.md).
+Amazon Web Services services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](./telemetry-metrics/METRICS.md).
 
 ![Telemetry Metrics on Amazon Grafana Dashboard](./telemetry-metrics/telemetry_metrics.png)
 
@@ -229,7 +229,7 @@ AWS services for monitoring and observability. For detailed setup and usage inst
 
 * **Cause**: There is a known issue with Visual Studio where regardless of settings for long file/folder paths in
   Windows Registry, some file IO functions will still only allow for a short file/folder path.
-* **Mitigation**: While not ideal, make sure you are building the Amazon GameLift Servers and AWS SDKs with as short a folder
+* **Mitigation**: While not ideal, make sure you are building the Amazon GameLift Servers and Amazon Web Services SDKs with as short a folder
   structure as possible. If you encounter the issue, then try moving your project to a folder closer to the root.
 
 ### Runtime error for missing libssl and/or libcrypto DLLs
