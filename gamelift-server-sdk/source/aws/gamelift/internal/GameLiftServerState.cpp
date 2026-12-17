@@ -736,7 +736,7 @@ GenericOutcome Aws::GameLift::Internal::GameLiftServerState::InitializeNetworkin
     // Input validations
     if (!authTokenPassed && !sigV4ParametersPassed && !isContainerComputeType) {
         const char* unauthorizedErrorMessageFormat = "Unathorized attempt to initialize networking. " \
-                "Auth token or AWS Signature V4 (SigV4) required. " \
+                "Auth token or Amazon Web Services Signature V4 (SigV4) required. " \
                 "Auth token may be set via ServerParameter::authToken or %s environment variable. " \
                 "SigV4 may be set via %s, %s and %s environment variables.";
 
@@ -1266,7 +1266,7 @@ void Aws::GameLift::Internal::GameLiftServerState::GetOverrideParams(
     if (*awsRegion != nullptr) {
         spdlog::info("Env override for awsRegion: {}", *awsRegion);
     }
-    // We are not logging AWS Credentials for security reasons.
+    // We are not logging Amazon Web Services Credentials for security reasons.
 }
 
 Outcome<std::map<std::string, std::string>, std::string> Aws::GameLift::Internal::GameLiftServerState::GetSigV4QueryParameters(

@@ -23,7 +23,7 @@ namespace GameLift {
 namespace Server {
 namespace Test {
 
-static const std::string sdkVersion = "5.6.2";
+static const std::string sdkVersion = "5.6.3";
 
 TEST(GameLiftServerAPITest, GIVEN_SdkVersion_WHEN_GetSdkVersion_THEN_success) {
     // GIVEN
