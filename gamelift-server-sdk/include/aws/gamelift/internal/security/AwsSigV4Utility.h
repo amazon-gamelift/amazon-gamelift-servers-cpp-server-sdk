@@ -47,7 +47,7 @@ private:
      * @brief This method uses OpenSSL EVP interface to compute the SHA-256 hash of the input string.
      *
      * References:
-     * - AWS SigV4 Documentation: https://docs.aws.amazon.com/IAM/latest/UserGuide/create-signed-request.html
+     * - Amazon Web Services SigV4 Documentation: https://docs.aws.amazon.com/IAM/latest/UserGuide/create-signed-request.html
      * - OpenSSL: https://docs.openssl.org/3.1/man3/EVP_DigestInit/
      * - SHA-256: https://datatracker.ietf.org/doc/html/rfc4634
      *
@@ -60,7 +60,7 @@ private:
      * @brief This method uses OpenSSL EVP_MAC interface to compute the HMAC (Hash-based Message Authentication Code) using the SHA-256 algorithm.
      *
      * References:
-     * - AWS SigV4: Documentation: https://docs.aws.amazon.com/IAM/latest/UserGuide/create-signed-request.html
+     * - Amazon Web Services SigV4: Documentation: https://docs.aws.amazon.com/IAM/latest/UserGuide/create-signed-request.html
      * - OpenSSL: https://docs.openssl.org/3.1/man3/EVP_DigestInit/
      * - HMAC: https://datatracker.ietf.org/doc/html/rfc2104
      * - SHA-256: https://datatracker.ietf.org/doc/html/rfc4634
